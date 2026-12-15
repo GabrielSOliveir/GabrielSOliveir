@@ -15,9 +15,11 @@ I study how computer vision models perform when the data changes. At ITA, I work
 
 ### 📄 Publications
 
+[Google Scholar profile](https://scholar.google.com/citations?user=FuwRpkwAAAAJ)
+
 - **G. S. Oliveira**, M. Habermann, D. A. Pamplona, T. N. Kuck, E. H. Shiguemori. [Regional Specificity of SAR-Based Illegal Mining Signatures in the Brazilian Amazon: A Cause Attribution Framework for Deforestation Alerts](https://doi.org/10.3390/rs18234153). *Remote Sensing*, 18(23), 4153, 2026.
 - **G. S. Oliveira**, M. Habermann, E. H. Shiguemori, A. Passaro. [Seleção de Atributos por Meta-heurísticas para Classificação de Mineração Ilegal via SAR Sentinel-1 na Amazônia](https://proceedings.science/proceedings/sbpo-2026/paper/232804?lang=pt-br). *SBPO 2026*, vol. 58, 340942. Full paper, oral presentation.
-- G. V. de Andrade, **G. S. Oliveira**, A. C. S. da Silva, M. C. N. Belderrain, L. Abuabara. *Renovation of a military airfield: an application of Soft Systems Methodology and AHP.* SBPO, 2022.
+- G. V. de Andrade, **G. S. Oliveira**, A. C. S. da Silva, M. C. N. Belderrain, L. Abuabara. [Problemática da reforma de um aeródromo militar: uma aplicação da SSM e AHP](https://proceedings.science/sbpo/sbpo-2022/trabalhos/problematica-da-reforma-de-um-aerodromo-militar-uma-aplicacao-da-ssm-e-ahp?lang=pt-br). *SBPO 2022*, vol. 54, 152960.
 
 ---
 
