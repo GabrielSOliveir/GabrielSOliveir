@@ -1,24 +1,22 @@
 ![banner](Banner.png)
 # Gabriel Oliveira
 
-### Machine Learning Scientist | M.Sc. in AI @ ITA
+### Machine Learning Researcher | Computer Vision · Model Evaluation | Optimization (OR) · LLM Agents & Evals | M.Sc. Candidate @ ITA
 
-I build ML models end to end, from problem framing to production: Bayesian forecasting, predictive maintenance, LLM-based agents and SAR remote sensing. Former fighter pilot and head of A-29 maintenance in the Brazilian Air Force.
-
----
+I study how computer vision models perform when the data changes. At ITA, I work with satellite radar imagery to understand when a model trained in one region can be used in another. I also build and evaluate multimodal systems, Bayesian forecasts and decision-support tools. My background is in flight operations and maintenance leadership as a former Brazilian Air Force fighter pilot.
 
 ### 🚀 Featured projects
 
-**[brazil-2026-election-night](https://github.com/GabrielSOliveir/brazil-2026-election-night)** — live hierarchical Bayesian projection of Brazil's 2026 presidential runoff from the official vote feed. Projected 51.75% with 85% counted vs. 51.79% final, while the raw count swung 4.4 points; calibrated intervals, a partial-count backtest harness and a reproducible replay of election night.
+**[sar-mining-attribution](https://github.com/GabrielSOliveir/sar-mining-attribution)** — I studied 26,123 deforestation alerts across four Brazilian states. A model trained in Pará retained its ranking performance in Mato Grosso but showed lower ROC AUC in Amazonas and Roraima than locally trained models. The repository includes data, spatial evaluation code and Google Earth Engine scripts. [Read the paper](https://doi.org/10.3390/rs18234153).
 
-**[sar-mining-attribution](https://github.com/GabrielSOliveir/sar-mining-attribution)** — cause attribution of Amazon deforestation alerts from Sentinel-1 SAR; F1 0.88 in Pará; shows that illegal-mining signatures don't transfer across states. Reproducible code and Google Earth Engine pipeline for the paper below.
+**[ecg-photo-triage](https://github.com/GabrielSOliveir/ecg-photo-triage)** — I evaluated a multimodal model on phone photos of printed ECGs. In a paired comparison on 224 images, preprocessing increased recall of reported findings from 54.0% to 57.1%. The model identified ST elevation in only 2 of 14 cases. A cardiologist reviewed the drafts before release.
 
-**[ecg-photo-triage](https://github.com/GabrielSOliveir/ecg-photo-triage)** — phone photos of paper ECGs → multimodal LLM drafts the report and plan → a cardiologist approves or corrects. Used on real cases; a paired A/B showed image preprocessing helps (14 better vs. 4 worse, p = 0.03), and a per-finding evaluation shows where an LLM is not an ECG reader (ST elevation 2/14).
+**[brazil-2026-election-night](https://github.com/GabrielSOliveir/brazil-2026-election-night)** — live hierarchical Bayesian projection of Brazil's 2026 presidential runoff from the official vote feed. Projected 51.75% with 85% counted vs. 51.79% final, while the raw count swung 4.4 points. Includes calibrated intervals, a partial-count backtest harness and a reproducible replay of election night.
 
 ### 📄 Publications
 
-- **G. S. Oliveira**, M. Habermann, D. A. Pamplona, T. N. Kuck, E. H. Shiguemori. *Regional Specificity of SAR-Based Illegal Mining Signatures in the Brazilian Amazon: A Cause Attribution Framework for Deforestation Alerts.* **Remote Sensing** (MDPI), accepted for publication, 2026.
-- **G. S. Oliveira**, E. H. Shiguemori, M. Habermann, A. Passaro. *Metaheuristic feature selection for illegal mining classification with Sentinel-1 SAR in the Amazon.* Brazilian Symposium on Operations Research (SBPO), 2026 — accepted as full paper.
+- **G. S. Oliveira**, M. Habermann, D. A. Pamplona, T. N. Kuck, E. H. Shiguemori. [Regional Specificity of SAR-Based Illegal Mining Signatures in the Brazilian Amazon: A Cause Attribution Framework for Deforestation Alerts](https://doi.org/10.3390/rs18234153). *Remote Sensing*, 18(23), 4153, 2026.
+- **G. S. Oliveira**, M. Habermann, E. H. Shiguemori, A. Passaro. [Seleção de Atributos por Meta-heurísticas para Classificação de Mineração Ilegal via SAR Sentinel-1 na Amazônia](https://proceedings.science/proceedings/sbpo-2026/paper/232804?lang=pt-br). *SBPO 2026*, vol. 58, 340942. Full paper, oral presentation.
 - G. V. de Andrade, **G. S. Oliveira**, A. C. S. da Silva, M. C. N. Belderrain, L. Abuabara. *Renovation of a military airfield: an application of Soft Systems Methodology and AHP.* SBPO, 2022.
 
 ---
